@@ -13,6 +13,9 @@ Official documentation, litepapers, and proposals for the CryptoSI DAO ecosystem
 ### Architecture
 - [DAO Dashboard Architecture](./dao-dashboard-architecture.md) — Planning document for the standalone DAO Dashboard application (wallet-gated governance hub).
 
+### Research
+- [Forum Platform Research](./forum-platform-research.md) — Evaluation of decentralised forum/governance platforms (Snapshot, Commonwealth, Discourse, Aragon, Discord) with recommendation.
+
 ---
 
 **Token:** CRDD — `0x239F89d0a2484f548A43D40244823623F3732a8B` (Arbitrum)
